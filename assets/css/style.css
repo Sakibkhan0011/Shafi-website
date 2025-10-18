@@ -1,0 +1,386 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+*{
+   font-family: "Inter", sans-serif;
+}
+
+h1 h2 h3 h4 h5 h6 p ul ol span{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;    
+}
+a{
+    text-decoration: none;
+}
+
+ul ol{
+    list-style: none;
+}
+
+
+nav{
+  background-color: rgb(0, 0, 0);
+}
+
+#mymenu li{
+    padding: 0 20px;
+}
+#mymenu a{
+    font-family: var(--font-family);
+font-weight: 600;
+font-size: 15px;
+border-bottom: 3px solid transparent;
+color: white;
+}
+#mymenu a:hover{
+  background-color: #ffc107;
+color: white;
+}
+#mymenu a.active{
+border-color:#ffc107 ;
+
+}
+
+
+
+#mymenu .card{
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  margin: 0 0 0 20px ;
+  background-color: #ffc107;
+}
+#mymenu .card-icon{
+  padding: 10px 0 0 13px;
+
+}
+.card:hover{
+background-color: #23a511;
+
+}
+
+
+/* Banner Start Here */
+
+#banner{
+  padding: 100px 0 0 0;
+  background-color: #000000;
+}
+
+#banner span{
+  color: #ffc107;
+}
+
+#banner .text h1{
+  color: #ffffff;
+  font-size: 60px;
+}
+#banner .text p{
+  color: #ffffff;
+}
+#banner .btn{
+  background-color: #ffc107;
+  color: white;
+}
+
+#banner .btn:hover{
+  background-color: #ffffff;
+  color: rgb(0, 0, 0);
+}
+.ic{
+  padding: 30px 0;
+}
+.ic .ic1{
+  padding: 0 20px 0 0 ;
+}
+
+.ic .ic2{
+  padding: 0 20px 0 0 ;
+}
+.ic .ic3{
+  padding: 0 20px 0 0 ;
+}
+iconify-icon:hover {
+    transform: translateY(-10px);
+    transition: 0.6s;
+    background-color: #000000;
+    border-radius: 20px;
+
+  }
+
+/* Banner Ends Here */
+
+
+
+/* About Start Here */
+#about{
+  padding: 150px 0 100px 0;
+  background-color: #000000;;
+}
+
+
+.about-text h2{
+  color: rgb(255, 255, 255);
+  padding: 0 0 20px 0;
+}
+.about-text p{
+  color: rgb(255, 255, 255);
+  padding: 10px 0 0 0 ;
+}
+#about .btn{
+  background-color: #ffc107;
+  color: white;
+}
+#about .btn:hover{
+  background-color: #ffffff;
+  color: rgb(0, 0, 0);
+}
+
+  /* About Ends Here */
+
+
+  /* Service Start Here */
+  
+  
+  #services {
+    text-align: center;
+    padding: 150px 0 100px 0;
+    background-color: #000000;
+  }
+  #services h2 {
+    font-weight: 600;
+    font-size: 2.2rem;
+    color: white;
+  }
+  #services p {
+    color: #aaa;
+    max-width: 700px;
+    margin: 15px auto 60px;
+  }
+  .service-card {
+    background: #111;
+    border-radius: 20px;
+    padding: 40px 25px;
+    transition: all 0.4s ease;
+    box-shadow: 0 0 25px rgba(255, 255, 255, 0.05);
+    height: 100%;
+  }
+  .service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 40px rgba(255, 193, 7, 0.2);
+  }
+  .service-card iconify-icon {
+    font-size: 40px;
+    color: #ffc107;
+    margin-bottom: 20px;
+  }
+  .service-card h4 {
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    color: #fff;
+  }
+  .service-card p {
+    color: #aaa;
+    font-size: 0.95rem;
+    margin-bottom: 25px;
+  }
+  .learn-more {
+    color: #ffc107;
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .learn-more:hover {
+    text-decoration: underline;
+  }
+  /* Service Ends Here */
+
+  /* Projects Start Here */
+  
+  #projects {
+    text-align: center;
+    padding: 150px 0 100px 0;
+    background-color: #000000;
+  }
+  #projects h2 {
+    font-weight: 600;
+    font-size: 2.2rem;
+    color: white;
+  }
+  #projects p {
+    color: #aaa;
+    max-width: 700px;
+    margin: 15px auto 60px;
+  }
+  #projects .p2{
+    padding: 20px 0 ;
+  }
+  #projects img:hover{
+    transform: translateY(-10px);
+    transition: all 0.5s ease;
+  }
+  /* Projects Ends Here */
+
+
+  /* Education Start Here */
+   #education {
+    text-align: center;
+    padding: 50px 0 100px 0;
+    background-color: #000000;
+
+  }
+  #education h2 {
+    font-weight: 600;
+    font-size: 2.2rem;
+    color: white;
+  }
+  #education .text-card{
+    margin: 50px 0;
+    padding: 50px 0;
+    width: 750px;
+    height: 380px;
+    background-color: #272727;
+  }
+  #education .text-card h4{
+    color: white;
+    padding: 0 60px 0 60px;
+    text-align: start;
+   }
+   #education .text-card p{
+    color: rgba(255, 255, 255, 0.432);
+    padding: 0 60px 0 60px;
+    text-align: start;
+   }
+   #education .text h3{
+    color: rgb(255, 255, 255);
+    text-align: center;
+   }
+   #education span{
+    color: #ffc107;
+    text-align: center;
+   }
+   #education .text{
+    padding: 50px 0 0 0  ;
+   }
+    #education .text p{
+    color: rgba(255, 255, 255, 0.514);
+    text-align: center;
+   }
+
+   
+   
+  /* Education Ends Here */
+
+  /* Pricing Start Here */
+    #Pricing {
+    text-align: center;
+    padding: 150px 0 100px 0;
+    background-color: #000000;
+  }
+
+  #Pricing h3{
+    color: white;
+  }
+   #Pricing h4{
+    font-size: 30p;
+  }
+  #Pricing .btn{
+    border-color: #ffc107;
+    color: white;
+  }
+  #Pricing .btn:hover{
+    background-color: #ffc107;
+  }
+
+
+
+
+  #Pricing h2 {
+    font-weight: 600;
+    font-size: 2.2rem;
+    color: white;
+  }
+  #Pricing p {
+    color: #aaa;
+    max-width: 700px;
+    margin: 15px auto 60px;
+  }
+  .Pricing-card {
+    background: #111;
+    border-radius: 20px;
+    padding: 80px 15px;
+    transition: all 0.4s ease;
+    box-shadow: 0 0 25px #ffc107;
+  
+  }
+  .Pricing-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 40px rgba(255, 193, 7, 0.2);
+  }
+  
+  .Pricing-card h4 {
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    color: #fff;
+  }
+  .Pricing-card p {
+    color: #aaa;
+    font-size: 0.95rem;
+    margin-bottom: 25px;
+  }
+  /* Pricing Ends Here */
+
+
+  /* Contact Start Here */
+  #contact{
+    padding: 150px 0 10px 0;
+    background-color: #313131;
+    text-align: center;
+  }
+   #contact .contact-input{
+    padding: 50px 0;
+   }
+   #contact .contact-input input{
+    width: 300px;
+    height: 50px;
+    margin: 0 0 20px 0;
+   }
+   #contact .contact-input p{
+    color: white;
+   }
+   #contact .contact-input .btn{
+    background-color: #ffc107;
+    color: white;
+    width: 200px;
+    height: 40px;
+   }
+   #contact .contact-input .btn:hover{
+    background-color: #000000;
+    color: white;
+    width: 200px;
+    height: 40px;
+  
+   }
+   #contact .contact-input .me{
+    justify-content: space-between;
+    padding: 20px 0 0 0 ;
+   }
+  #contact h1{
+    color: white;
+  }
+   #contact h5{
+    color: white;
+  }
+  #contact h4{
+    color: white;
+  }
+   #contact .contact-info .info-card{
+    width: 550px;
+    height: 200px;
+    background-color: #000000ad;
+    padding: 0 0 20px 0;
+    margin: 20px 0 20px 0;
+    border-radius: 15px;
+  }
+  #contact .contact-info .info-card iconify-icon{
+    padding: 20px 0;
+  }
+  /* Contact Ends Here */
